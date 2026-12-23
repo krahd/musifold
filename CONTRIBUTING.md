@@ -24,3 +24,7 @@ Corrections and focused improvements are welcome, especially for:
 ## Reporting a problem
 
 Use the issue templates. For a grid error, include the layout, row, column, expected note and observed note. For a theory error, include the root, pattern name, expected pitch set or voicing, and a reliable reference where possible.
+
+## Musical representation
+
+See [musical representation beyond pitch geometry](docs/musical-representation-lessons.md) for distinctions that should inform proposals involving rhythm, articulation, tuning, timbre or musical identity. These are design considerations, not requirements to expand the existing application.
